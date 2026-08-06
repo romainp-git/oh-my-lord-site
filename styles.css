@@ -443,9 +443,9 @@ section {
   scroll-margin-left: var(--pad-x);
   color: var(--paper);
 }
-.project-card:nth-child(even) {
+/* .project-card:nth-child(even) {
   margin-top: 64px;
-}
+} */
 .project-visual {
   position: relative;
   aspect-ratio: 0.82;
